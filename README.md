@@ -1,6 +1,6 @@
 # provenance-kit
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#provenance-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#provenance-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 provenance-kit is a copy regression gate for teams that already know the wording they never want shipped. You keep a short ledger of banned and retracted phrases, and of wording that needs an evidence link beside it. The gate scans the text you ship and fails the build, with file, line and column, when a listed phrase comes back. It also checks that required statements, such as a disclaimer, are present. It runs offline on text you pass in, with no runtime dependencies.
 
